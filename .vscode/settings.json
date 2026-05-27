@@ -1,0 +1,11 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/bin/gcc",
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        "stdio.h": "c",
+        "PRIM.C": "cpp",
+        "PR.C": "cpp",
+        "p.C": "cpp",
+        "P4.C": "cpp"
+    }
+}
